@@ -32,3 +32,33 @@ Once it has been loaded you should see this when you click the puzzle icon
 
 Make sure to pin the extension to the browser otherwise the main functionality will not be enabled.
 
+If this step was done correctly by clicking the Baleen icon you should see the following side panel open
+
+<img width="1324" height="904" alt="image" src="https://github.com/user-attachments/assets/e5fa524c-88f8-4256-b87f-3b9d62f2ca03" />
+
+
+## Application
+
+### Mac OS 
+
+The Baleen Application is in very very early development. It was somewhat rushed to be in a ready version for DevCamp. It has not been officially signed and may require the user to allow the application to run.
+
+<img width="293" height="275" alt="image" src="https://github.com/user-attachments/assets/ff88a856-ac7a-4f31-a841-a45d55689d9f" />
+
+If you are presented with this screen you will need to go to your System Settings -> Privacy & Security, and scroll to the bottom.
+
+Relaunch the application and you should see the following
+
+<img width="470" height="284" alt="image" src="https://github.com/user-attachments/assets/a0e94b9c-07cd-4b62-bded-5fe7faf3bfc5" />
+
+Click "Open Anyway" and Baleen should launch.
+
+#### Permissions
+
+Baleen will request to have access to the `Documents` directory, or any directory you store a config file that you attempt to load into the Baleen App.
+
+### Windows Users
+
+Im sorry windows people, I am not near my desktop at the time of writing this so I don't have any way to confirm the full set up steps. You will likely have to trust the .exe, or something similar. If stuck here please reach out to me and I will help you get started.
+
+
