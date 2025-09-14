@@ -109,5 +109,19 @@ The Minimum Page Count will set the minimum amount of pages Baleen will need to 
 The Time Delay feature is essentially the same as the one in the Settings, increasing this value can result in better generations because it gives the browser more time to load elements, which may contain links to pages that match the URLRule.
 
 
+### Help
+
+<p align="center">
+<img width="337" height="126" alt="image" src="https://github.com/user-attachments/assets/b1d97db9-0100-4053-bc9a-17c1cb6ee159" />
+
+</p>
+
+Honestly don't use the starter guide lol.
+
+The "Report an Issue" option will open a google form where you can report any issues, or make feature recommendations.
+
+It allows for uploading of JSON files so I can inspect the generated configurations and test later. You can also upload images, and other files if needed. 
+
+Please use this feature, especially if Baleen does not do what you want it to do. 
 
 
