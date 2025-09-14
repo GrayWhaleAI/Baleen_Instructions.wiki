@@ -20,3 +20,13 @@ The Baleen Application takes in the generated configuration files and uses them 
 
 1. Chrome (This will be used by the Baleen Application)
 2. A Chromium based browser (to load the browser extension)
+
+If on MacOS you will need to be using the ARM based Mac systems, Intel Macs are not supported. Unfortunately this is just due to the bundling process. 
+
+Windows should be okay if on Windows 11.
+
+## Reporting Problems or Making Suggestions 
+
+[Baleen Report Form](https://forms.gle/LdhLCaD8cQ59qTzW8)
+
+Above is a google form you can use to report issues you encounter, or to make suggestions for features. 
