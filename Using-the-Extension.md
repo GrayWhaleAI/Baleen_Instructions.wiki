@@ -42,3 +42,11 @@ We can optionally give names to these elements using the `Name` field. This will
 
 <img width="585" height="509" alt="image" src="https://github.com/user-attachments/assets/4529799a-221c-4738-be25-29282649d63b" />
 
+
+## Actions
+
+Actions are user actions we can record that will be ran before the scraping takes place. It is not a perfect system but ideally you can do things like searching for elements before scraping them. While they are supported right now I think the explanation for them might be a little convoluted and confusing. For most things you will likely be able to just use the URL Rule and Element Selection stuff. If you are hard pressed to use the actions please ask me on discord or in person at dev camp. Sorry i sleepy
+
+## Exporting Configs
+
+After we have created our URL Rule, and Element Selections we will
