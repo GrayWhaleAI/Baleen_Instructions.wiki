@@ -8,6 +8,8 @@ Before you run Baleen however you will need to make sure you have the following 
 2. A Page Config
 3. A Setting Config (this is created by Baleen on your first launch and automatically added into the app, however if you want to create different settings configs you can
 
+> Action Configs are not required for Baleen to run
+
 ## Making your own config files
 
 While the extensions main purpose is to generate these files for you, sometimes it can be helpful to make these files yourself or at least know how to edit them. I would not recommend trying to make your own action, or scrape config as the extension handles a lot of the grunt work. However knowing the setup can allow you to make on the fly adjustments to your scraping process.
